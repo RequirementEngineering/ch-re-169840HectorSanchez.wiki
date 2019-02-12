@@ -1,2 +1,2 @@
-![Mental map](https://ibb.co/L9MMn4v)
+![Mapa mental](https://i.ibb.co/7rHH27b/Software-Processes.png)![Mental map](https://ibb.co/L9MMn4v)
 Welcome to the ch-re-169840HectorSanchez wiki!
